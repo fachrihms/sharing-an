@@ -15,7 +15,7 @@ export default function Home() {
   const [status, setStatus] = useState('Atau isi manual di bawah.');
   const [busy, setBusy] = useState(false);
   const [link, setLink] = useState('');
-  const [shots, setShots] = useState([]); // foto struk yang menunggu dibaca
+  const [shots, setShots] = useState([]); // foto struk menunggu dibaca
   const [me, setMe] = useState('');
   const [picks, setPicks] = useState({}); // { nama: [id porsi] }
   const [copied, setCopied] = useState('');
