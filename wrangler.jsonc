@@ -1,7 +1,7 @@
 
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "itemized-split-bill",
+  "name": "sharing-an",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-12",
   "compatibility_flags": ["nodejs_compat"],
